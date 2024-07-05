@@ -22,7 +22,7 @@ Microcontroller: MAK02
 ## LIPW017
 Microcontroller: STM32L051C8
 
-**SUPPORTED** :white_check_mark:
+:white_check_mark: **SUPPORTED**
 ![LIPW014-BACK](https://github.com/mnh-jansson/open-battery-information/assets/39061161/72f1c6e6-454a-43c9-92ed-a70a100bdd61)
 ![LIPW014-FRONT](https://github.com/mnh-jansson/open-battery-information/assets/39061161/7b4ec313-f8cd-4409-8567-e17fd7c63ddd)
 
