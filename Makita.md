@@ -14,6 +14,14 @@ Microcontroller: UPD78F0513
 
 :x: **NOT SUPPORTED**
 
+## LIPW006
+Microcontroller: UPD78F0513
+
+:x: **NOT SUPPORTED**
+
+![LIPW006-BACK](https://github.com/user-attachments/assets/e507f5fe-ee11-48ee-a560-2e98206bca80)
+![LIPW006-FRONT](https://github.com/user-attachments/assets/878b08e6-6ae3-49ad-8103-0bfa026486d6)
+
 ## LIPW014
 Microcontroller: MAK02
 
