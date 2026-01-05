@@ -80,8 +80,6 @@ Main fuses: 2x JHC 7358 50A
 
 Microcontroller: uPD78F0513
 
-Charge fuse: D6SC5 15A
-
 Main fuses: 3x SFK 30A
 
 :x: **NOT SUPPORTED**
