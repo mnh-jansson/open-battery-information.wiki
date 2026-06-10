@@ -164,6 +164,9 @@ Main fuses: 3x SFK 30A
 > [!WARNING]
 > If the battery locks after charging, there is currently no known fix and the board should be swapped. 
 
+> [!win]
+> Если после разблокировки батареи она отказывается заряжаться на родной зарядке (мигает индикатор перегрева), надо "взбодрить"  предохранитель. Кратковременно замкнуть + и - аккумулятора. Не помогает, процедуру повторить.
+
 ![LIPW017-FRONT](https://github.com/user-attachments/assets/ea7b09e4-bd74-48f4-81c0-aa68fb354ba7)
 ![LIPW017-BACK](https://github.com/user-attachments/assets/cb7740ca-2cf5-4cba-9341-8c008740b6e1)
 
