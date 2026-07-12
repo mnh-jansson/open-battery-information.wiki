@@ -159,7 +159,7 @@ Main fuses: 3x SFK 30A
 :white_check_mark: **SUPPORTED**
 
 > [!IMPORTANT]
-> Battery cell contacts must be connected in sequential order from V0 through V5, otherwise trying to charge will result in a blinking red light on the charger
+> To prevent the charger's red LED from flashing, you must disconnect the jumper labeled 29 (located at the top, near the fuse) before soldering the PCB back in place. Once the PCB has been soldered back in place, reconnect jumper 29.
 
 > [!WARNING]
 > If the battery locks after charging, there is currently no known fix and the board should be swapped. 
